@@ -1,0 +1,19 @@
+import { Theme, FoodGroup } from "./types";
+
+export const CATEGORY_THEMES: Record<string, Theme> = {
+    vegetales: { color: "#10B981", bg: "bg-emerald-50", border: "border-emerald-200", text: "text-emerald-700", icon: "Leaf", label: "Vegetales" },
+    proteinas: { color: "#F59E0B", bg: "bg-amber-50", border: "border-amber-200", text: "text-amber-700", icon: "Activity", label: "Proteínas" },
+    carbohidratos: { color: "#EF4444", bg: "bg-red-50", border: "border-red-200", text: "text-red-700", icon: "Zap", label: "Carbohidratos complejos" },
+    grasas: { color: "#3B82F6", bg: "bg-blue-50", border: "border-blue-200", text: "text-blue-700", icon: "Droplet", label: "Grasas" },
+    especias: { color: "#6366F1", bg: "bg-indigo-50", border: "border-indigo-200", text: "text-indigo-700", icon: "Sparkles", label: "Especias" },
+    frutas: { color: "#EC4899", bg: "bg-pink-50", border: "border-pink-200", text: "text-pink-700", icon: "Apple", label: "Frutas" }
+};
+
+export const FOOD_DATABASE: Record<string, FoodGroup> = {
+    vegetales: { label: "1. Vegetales", items: ["Acelgas", "Achicoria", "Ajetes tiernos", "Ajo", "Alcachofas", "Alga Kombu", "Alga Nori", "Alga Wakame", "Apio", "Berenjena", "Berros", "Bok Choy", "Boletus", "Borraja", "Brócoli", "Brotes de brócoli", "Calabacín", "Calabaza", "Canónigos", "Cebolla", "Cebolleta/Cebollino", "Chalotas", "Champiñón Portobello", "Chirivía", "Chucrut", "Coles de Bruselas", "Coliflor", "Colinabo", "Daikon", "Diente de león", "Endivias", "Escarola", "Espagueti de mar", "Espárragos blancos", "Espárragos verdes", "Espinacas", "Grelos", "Hinojo", "Hojas de mostaza", "Hojas de remolacha", "Judías verdes", "Kale", "Kimchi", "Lechuga hoja de roble", "Lechuga Trocadero", "Lombarda", "Maitake", "Nabo", "Pepino", "Pimiento", "Pimientos de Padrón/Gernika", "Rábanos", "Rebozuelos", "Remolacha", "Repollo", "Rúcula", "Setas Cardo", "Setas Ostra", "Setas Shiitake", "Tirabeques", "Tomate", "Zanahoria"] },
+    proteinas: { label: "2. Proteínas", items: ["Almejas", "Alubias", "Bacalao", "Berberechos", "Bonito del norte", "Boquerones/Anchoas", "Caballa", "Cabrito", "Calamar", "Conejo", "Corazón", "Cordero/Lechazo", "Dorada/Lubina", "Edamame", "Gambas", "Garbanzos", "Hígado", "Huevos codorniz", "Huevos gallina", "Jabalí", "Jurel", "Langostinos", "Lenguado", "Lentejas", "Mejillones", "Melva", "Merluza", "Natto", "Pato", "Pavo", "Pollo (corral/eco)", "Pulpo", "Rape", "Rodaballo", "Salmón salvaje", "Semillas de cáñamo", "Sepia", "Tempeh", "Ternera (pasto)", "Tofu", "Venado"] },
+    carbohidratos: { label: "3. Carbohidratos complejos", items: ["Amaranto", "Arroz Basmati", "Arroz Integral/Rojo/Negro", "Avena (SG)", "Boniato/Batata", "Mijo", "Ñame", "Patata (enfriada)", "Plátano macho", "Quinoa", "Teff", "Trigo Sarraceno", "Tupinambo", "Yacón", "Yuca"] },
+    grasas: { label: "4. Grasas", items: ["Aceite de coco", "Aceitunas", "Aguacate", "Almendras", "AOVE (Aceite Oliva)", "Avellanas", "Ghee", "Leche de coco", "Mantequilla (pasto)", "Nueces", "Nueces de Brasil", "Nueces Macadamia", "Pistachos", "Semillas de Calabaza", "Semillas de Chía", "Semillas de Girasol", "Semillas de Lino", "Semillas de Sésamo"] },
+    especias: { label: "5. Especias", items: ["Albahaca", "Anís estrellado", "Azafrán", "Canela Ceylan", "Cardamomo", "Cayena", "Cilantro", "Clavo", "Comino", "Cúrcuma", "Eneldo", "Fenogreco", "Guindilla", "Hinojo grano", "Jengibre", "Limón (zumo)", "Menta/Hierbabuena", "Orégano", "Perejil", "Pimentón dulce", "Pimentón picante", "Romero", "Salvia", "Tomillo", "Vinagre Manzana"] },
+    frutas: { label: "6. Frutas", items: ["Albaricoque", "Arándanos", "Caqui", "Cerezas", "Chirimoya", "Ciruelas", "Frambuesas", "Fresas/Fresones", "Granada", "Grosellas", "Higos", "Kiwi", "Limón/Lima", "Mango", "Manzana", "Melocotón", "Moras", "Naranja/Mandarina", "Nectarina", "Papaya", "Pera", "Piña", "Plátano", "Pomelo", "Uvas negras"] }
+};
